@@ -6,6 +6,7 @@ Place a garment on a model image for fit visualization. This guide covers the mo
 
 ## Related Projects
 
+- [Virtual Try On API on Hugging Face](https://huggingface.co/Muapi/Virtual-Try-On-API)
 - [Product-Photography-API](https://github.com/Anil-matcha/Product-Photography-API)
 - [Image-Face-Swap-API](https://github.com/Anil-matcha/Image-Face-Swap-API)
 
